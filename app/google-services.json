@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "531883268212",
+    "project_id": "liveorderstatustracker",
+    "storage_bucket": "liveorderstatustracker.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:531883268212:android:a2fb17e08333bd45891921",
+        "android_client_info": {
+          "package_name": "com.rick.liveorderstatustracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDw9Cvf9t2M6RPuBvxAARG5xU9kvKbP7mE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
